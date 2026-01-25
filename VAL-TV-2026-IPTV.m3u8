@@ -1,0 +1,132 @@
+#EXTM3U
+
+############################################ BBB 2026 ######################################
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://s2-quem.glbimg.com/JllEuhxPEeg0bHa1yfaQ9Swz0LM=/0x0:900x900/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2025/T/S/7WVCvqQj6bAY9flbcdLQ/bbb25.jpg" group-title="BBB", Mosaico
+https://image-storage-51.imgcontent.xyz/live/bbb26-3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://s2-quem.glbimg.com/JllEuhxPEeg0bHa1yfaQ9Swz0LM=/0x0:900x900/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2025/T/S/7WVCvqQj6bAY9flbcdLQ/bbb25.jpg" group-title="BBB", Acompanhe a Casa 1
+https://image-storage-51.imgcontent.xyz/live/bbb26/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://s2-quem.glbimg.com/JllEuhxPEeg0bHa1yfaQ9Swz0LM=/0x0:900x900/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2025/T/S/7WVCvqQj6bAY9flbcdLQ/bbb25.jpg" group-title="BBB", Acompanhe a Casa 2
+https://image-storage-51.imgcontent.xyz/live/bbb26-2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://s2-quem.glbimg.com/JllEuhxPEeg0bHa1yfaQ9Swz0LM=/0x0:900x900/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2025/T/S/7WVCvqQj6bAY9flbcdLQ/bbb25.jpg" group-title="BBB", Acompanhe a Casa 3
+https://image-storage-51.imgcontent.xyz/live/bbb4/index.m3u8
+
+
+############################################ BRASIL ######################################
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9a/Telecine_Cult%282021%29.png" group-title="BRASIL", Telecine Cult
+https://image-storage-3005.imgcontent.xyz/live/telecinecult/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.stickdecor.com.br/wp-content/uploads/2019/05/RBTV-logo-rede-brasil.png" group-title="BRASIL", Rede Brasil
+https://cdn-tiva-video09-logicahost-com-br.smartbit.co/redebrasiloficial/redebrasiloficial/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/7igGMwH.png" group-title="BRASIL", Canal 25 - Jundiai
+https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPHCKZ28Mnve3WjDZEnvlerrKDn2o2_K_2ZCoSrgrgCzcD6VR81N4ruI38jE2ylGrLNnBOO80AnwAxTpuqh0Iextiv91ug6XmsYsvTyA6J5fX9EYaUsnBELJF9ywRRpwlDWagIcRhh4Uxg3q0nLZ2uYUD0g3KXdBzWvmx8eepz1xPstAKicovtHM8xIeg/s167/canal38.jpg" group-title="BRASIL", Canal 38 - Arapongas PR
+https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwBM4fTKujr6dnuSeXxHmU5pAlD7_vVXLygMvlxQbIaQggCIBJbUdnFI9cFxU9B387mmr-5qFiPOp3Mqc40ytWrVlbcqeaplgftZ42V-O2GAlKtvLLvf5ByRCpS2zRFUNau8uLnotDjXvya80mDVLIsR1iZjkMOukNe3icNnPdf0bjYbCLnpglgan7Z6M/s225/sic%20tv%20rondonia.jpg" group-title="BRASIL", SIC TV Rondonia
+https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/7/76/Logotipo_da_RPC.png" group-title="BRASIL", TV Paraná
+http://200.189.113.201/hls/tve.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrVaXg72EPTwB7z5zC67EIEC6YxJvcsBhWdxTHaM9SGgFoQBpLHhw31sG0_ccgDKgJV_9b5mzRbFo_CmTiPpQVWMqQTDdywFJaJsIPo1oxunOAaBpNiOiJIGb8sXmrYpkDKGcONoAU9X8aT3CG1sHOYOCx__K6TUS79RWQBUEhN2XN4116NlEFPr7muGg/s443/jp%20news.jpg" group-title="BRASIL", Jovem Pan News
+https://d6yfbj4xxtrod.cloudfront.net/out/v1/7836eb391ec24452b149f3dc6df15bbd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMUk6Cua68SJ4iag7lW2hKQthcWlIrG_1WOUdB-MAAQMufiBrPhPDAsaWvhY-JxlH8Na3LFpTVmlxFUwZVScG1i9EcFIFxFuqb-xtS6yiVf7lhAbBadcXVocXvzhXcKH3SoXAFxwX0gJp9tV8kOVq_Ob9_xW2iiDEFs46GP68nIP95P0K3Za6vTQr0mgg/s198/times%20brasil.jpg" group-title="BRASIL", TIMES Brasil
+https://cr7v.short.gy/ManoTV/TimesBrasil/Whats75991634025/CNBC/Index.m3u8
+
+
+############################################ USA ######################################
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/NBC_logo_2022_%28vertical%29.svg/250px-NBC_logo_2022_%28vertical%29.svg.png" group-title="USA", NBC
+https://fuel-streaming-prod01.fuelmedia.io/v1/sep/aa4a4c09-3610-4af7-9539-349e9a91cfd2/e48409e7-672d-42f2-b5e0-ebb6744b0425/6S3500K720AWS/SM/content.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Buzzr_logo.svg/250px-Buzzr_logo.svg.png" group-title="USA", Buzzr
+https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/profile/0/profileManifest.m3u8?_uid=6f0934bd-0125-47b0-a673-6ad627225246&rK=b1&_did=d8ac68e7-7326-fd30-c57c-627c7438053a
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="USA", Nickelodeon
+http://23.237.104.106:8080/USA_NICKELODEON/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://pbs.twimg.com/profile_images/742353626518171648/Pq3Zw6NT_400x400.jpg" group-title="USA", USA Today News
+https://usatodaynews-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-ZI4ljBahVuQks9h0y20fyEivbUtYjrjoaQn3Y44vFKJ5gbJYh-oXn9fLVxG9xIwTHeNdJ8-f5XNu4ArYAug-j9Sc2nYe1qLgX6Aq_O0fNL2SxWZSWNILWXI02Qeh1HxU5Bk75kRT8-pc_AYRliZIY-TE6YPCN3VukxbQ-TRjdCcNSJzMK10XIRquBts/s192/TV%20Say%20Yes%20to%20the%20Dress.jpg" group-title="USA", TV Say Yes to the Dress
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6532e8342cf13100083b404c/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d1026-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=f2a7d6f8-3ba5-4ec9-acb3-0ba652bd6b1a
+#EXTINF:-1 tvg-id="" tvg-logo="https://images.seeklogo.com/logo-png/31/1/bbc-america-logo-png_seeklogo-314510.png" group-title="USA", BBC America
+https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/profile/0/profileManifest.m3u8?_uid=6f0934bd-0125-47b0-a673-6ad627225246&rK=b1&_did=d8ac68e7-7326-fd30-c57c-627c7438053a
+
+
+############################################ PORTUGAL ######################################
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/5/51/Logo_SIC_2018.png" group-title="PORTUGAL", SIC
+https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/b89cc37caa6d418eb423cf092a2ef970/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://media.rtp.pt/empresa/wp-content/uploads/sites/31/2015/07/rtp_positivo_vert_RGB1.png" group-title="PORTUGAL", RTP INTERNACIONAL
+https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5MzUzODQxIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9ydHBpL2Jyb3dzZXItSExTOC8iLCJzZXNzaW9uX2Nkbl9pZCI6IjZlNzg4NWU3NTYzYWZmMTkiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzEwLjAuMjI5LjE5Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI0MSIsInNvdXJjZXMiOls0OF19.g1zfHyWptRNFqAb3-0yJbB9w0_buKb8hxblH6hZ_Fda5SGLFB5P0gYIs3nbJVZRiklndEPTVKO-DlzynMeFhgw==/live/eds/rtpi/browser-HLS8/rtpi-avc1_3000000=10009.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Log%C3%B3tipo_TVI.png/872px-Log%C3%B3tipo_TVI.png" group-title="PORTUGAL", TVI
+https://video-auth6.iol.pt/edge_servers/tvi-720_passthrough/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MS8yNC8yMDI2IDQ6MjQ6MjEgUE0maGFzaF92YWx1ZT13MU0wZWhtOGpjcFo1V2h4UmUyOVVBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZTkwMGI2MDctMGIxYi00NTUwLWE3N2MtY2UwMDVjYjcxZTEy
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijVBR45yCLWvDJlikEvxHY9DVSW93yazn08iMWg6h3oZpoi9_5LMoIT9yjdsoXwGuh7JjAWyry_SA-jGpzCqV-rQc6eEfSm7ezFSb8mPAgx2gtRG0Z82CoEfAUQNSUPC62L4X5-EESktZ8oEKf6QHc2ViUpHyOFw2lbxWEE3LwQ8t6M4zIrdENH_TgDsg/s254/v%20mais%20tvi.jpg" group-title="PORTUGAL", V+ TVI
+https://video-auth2.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/chunks.m3u8?nimblesessionid=183490898
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcEvMZ71nHs96MhwtC_8X9vVjnIqqoXbq_62W5Ic3rq8WDdRNcnCajtpJthkaCc7gkQLQEBj9GXdMYYRTnumDCkEs1uwQNdcDqFfkQ7lY0PCz5X16q3FLbzY46_pts4sqRIAYYtOqaQZzABMmtOMGPNOXBELxLlVxl_Blsxv_8Dx7B9tWcROqPAKvlDVA/s475/tvi%20reality.jpg" group-title="PORTUGAL", TVI REALITY
+https://video-auth4.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/chunks.m3u8?nimblesessionid=670809715
+
+
+############################################ MUNDO ######################################
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLnAIVtRCUV4VicBDELOInKlxwMwoaMqPpxx1cy3BEstrpkOCBA7ntC4Y_mee2chWrmv7Ru_OZ4hM3yUIReSPxrqoPTjT_NYXgh3g3FXsHhE0oSN0blRUWh4_sPNJf7TwD3P7RsyrADLSL7GLj6eCLvvKu7GqndnFdrbHiZyixZbVfuD58g7JGV2kS024/s191/tve%20internacional.jpg" group-title="MUNDO", TVE Internacional
+https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist1080.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Logo_of_RAI_%282016%29.svg/960px-Logo_of_RAI_%282016%29.svg.png" group-title="MUNDO", Rai 1
+https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Logo_of_RAI_%282016%29.svg/960px-Logo_of_RAI_%282016%29.svg.png" group-title="MUNDO", Rai Italia - Africa do Sul
+https://ilglobotv-live.akamaized.net/channels/RAIItaliaSudAfrica/Live.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Logo_of_RAI_%282016%29.svg/960px-Logo_of_RAI_%282016%29.svg.png" group-title="MUNDO", Rai Italia - Americas
+https://ilglobotv-live.akamaized.net/channels/RAIItaliaSudAmerica/Live.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Logo_of_RAI_%282016%29.svg/960px-Logo_of_RAI_%282016%29.svg.png" group-title="MUNDO", Rai World Premium
+https://ilglobotv-live.akamaized.net/channels/RAIPremium/Live.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Canale_7.png" group-title="MUNDO", Canale 7 - Italia
+http://wms.shared.streamshow.it:1935/canale7/canale7/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.nicepng.com/png/full/394-3942848_abc-news-logo-australian-broadcasting-corporation-png.png" group-title="MUNDO", ABC - Australia
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaoH3a48416huEgIpr1NoE9H_bCx1Pilg6cR6HUGL2t8VvDXfebj7wTj23z2ZQfGHkn3ChKuQ0GloxRIQiSaVYqgM3UphndpbrkqaYxoPr63_u8N33XaNeblKWH_h4zZcehnJ4nNtfovtsCLMJObudHr2zMvo2rbZYcrs68wSqSw0DBbU3-NyxKapabcU/s176/baden%20tv%20alemanha.jpg" group-title="MUNDO", Baden TV - Alemanha
+http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Las_Estrellas_logo_%282016%29.png" group-title="MUNDO", Las Estrellas - México
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivR1pIKZSq8T3xKeVnuBf_NXHg1J9Ifw_4SwakSsgTxcM13jumNPeFG5EOfee2qArIuX6RBHiLzrjEYtQQvZD597wbfdV-vo7vcAt6iIVukBPFxpbM3_rqtTaqh_I00_OXkYMq-5nKTtRkVhkIPVs5t_CA180EQ__wd_eJOmEN2x90nFtnfQTCYWYgtCo/s130/nippon%20tv.jpg" group-title="MUNDO", Nippon TV - Japão
+https://ntv4.mov3.co/hls/ntv.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUiTyLELiBmf4oNRlccr5dyQCzdWY7yt5olVskvYzCzU75Yil1JR_Ye7JJOG4d0GZJCK9z8Cb9iBezwOMdV9GKTuXAhzCKYkjuzUiGPyMZDXDL-aSIztgze-KTh5qcGeB28dwJjWE819ziNMIBOfpIxqTr35VvI8HD6QqljGth3WSEPU_bSsfu16de5Qw/s544/telecinco.jpg" group-title="MUNDO", Telecinco
+http://185.189.225.150:85/TeleCincoHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://telset.ee/userfiles/uploads/images/BollywoodHD_logo.png" group-title="MUNDO", Bollywood HD
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/bollywood-hd/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.monpetitforfait.com/comparateur-box-internet/wp-content/uploads/2020/05/logo-tv8-international.png" group-title="MUNDO", TV8 International
+http://185.234.111.229:8000/play/a01x
+#EXTINF:-1 tvg-id="" tvg-logo="https://images.seeklogo.com/logo-png/30/2/telefe-ls84-tv-canal-11-logo-png_seeklogo-305456.png" group-title="MUNDO", TELEFE - Argentina
+https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/chunks.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/330px-Canal_26_logo_%282022%29.svg.png" group-title="MUNDO", Canal 26 - Argentina
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8
+
+
+############################################ OUTROS ######################################
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", MR. BEAN
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/cb7f3e167b766fdc9bc2356e83f140aade026a8b5634816065f8079226cb4b0f80bafbcbee18eb4a03e24094385631004262d519ce64669e802ef716776c69108a99b265d992026eeb86092e21a3321855e71e6490650f77eeec18238c29fa2c5644a65a38167aa6953dd00a4ed5dc53d02a39fcf88e3a66644a2cc71f02b8f541a2fbe54345c66cbfb10c2bc47914a5db5dccd71ba583d2498a108175a4459a96a29685198ad58c62a801b27951087378d4d52b95905be183cb383dc8741a7c74248e292e4d2f46e465711e9eddd9be7ff61fbcf14fe35316cbce1cd2e64ae758a51cb3e90e81a0becd4b4238dea4110175e78da4fb6306b0789d4ff449a453b826287a84626927a903263d82f4c815cbf01499891384a16512020df02f94b0bd99e6bc814bd3708497b4d00a4b40670b15951d8cae2d8a799328f38e2428521b10f6da4d92d2901e11725f8a8569d11130b0cfc4d68c597599365b12c348ed7629208c386577e06dde9f3f67866f4aa63d2ff45530cf13a8ec62a5e98bab567b86dfc143ed66a0e05985b851ff1f49336884fb225b4a5b6e90bf367f5757f705b58384b10d4a6a8ad0c2f1c75f3d7d49345a1e84efe230d6cef7201312ce443522133412850fc266cf0a2b557b297f2f2ebcdfe3e672b421464963a1e0f349fff304a347/55/1920x1080_6046040/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", SNL Vault
+https://xumo-xumoent-vc-103-d3uqt.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", ABC Australia
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", Classique TV
+https://stmv1.srvif.com/classique/classique/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", GeekDot
+https://stream.ichibantv.com:3764/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", Séries Antigas
+https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", BUZZR
+https://fl3.moveonjoy.com/Buzzr/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", COZI TV
+https://fl3.moveonjoy.com/COZI_TV/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", Decades
+https://dvrfl03.bozztv.com/hdirect/hdirect-ovair1-decades/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", The Price is Right
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/64c2214c2a7f2200089a0c4b/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=2c7c507a-35fc-11ef-a031-2b5d494037a2&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c93e6330-dc43-4864-ad74-9144287f8bbd
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", Timeline
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", 30A TV Classic Movies
+https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", TODAY All Day
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d695f7db53adf96b78e7ce3/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c73e2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=4b9a9385-79d0-48ba-8524-7334c82add93
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", BET East
+https://fl3.moveonjoy.com/BET_EAST/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="OUTROS", XXX
+https://outbound-proxy-us-east1-0-glob-usercontent-client-id-5246490019.gc4d1o1kmu0ujc9uulvt8sz4e2t84ck0z7uvrzkbe2stjvfds1fdrfwumcbno8s.foo/docs/sexhot/__index.m3u8?sv=129&nu3zAQc9HC3GbwJq=1768848452-VD%2FA1%2Bs8NFd9Z4U8qJ%2F66RgQKHJRO49SUIcprHJJlfM%3D
